@@ -1,22 +1,21 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   main.c                                             :+:      :+:    :+:   */
+/*   ft_putchr.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: jbalayan <jbalayan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/10 15:52:46 by jbalayan          #+#    #+#             */
-/*   Updated: 2026/10/10 15:57:03 by jbalayan         ###   ########.fr       */
+/*   Created: 2026/10/13 21:58:26 by jbalayan          #+#    #+#             */
+/*   Updated: 2026/10/14 10:57:42 by jbalayan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "get_next_line.h"
-#include <stdio.h>
-#include <fcntl.h>
+#include "ft_printf.h"
 
-int	main()
+int ft_putchr(char   c)
 {
+    int count;
 
-
-	return (0);
+    write(1, &c, 1);
+    return (count = 1);
 }

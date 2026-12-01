@@ -42,4 +42,3 @@ Run `make` first so that `libft.a` exists.
 - [C reference](https://en.cppreference.com/w/c)
 - [Norminette](https://github.com/42School/norminette)
 
-I used ChatGPT to help me understand pointers and linked lists, review some code, and prepare the Makefile and README. I still need to check and test my code myself.

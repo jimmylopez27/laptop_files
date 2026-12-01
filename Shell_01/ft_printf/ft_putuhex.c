@@ -1,41 +1,39 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   get_next_line_utils.c                              :+:      :+:    :+:   */
+/*   ft_putuhex.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: jbalayan <jbalayan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/10 15:48:55 by jbalayan          #+#    #+#             */
-/*   Updated: 2026/10/10 17:17:14 by jbalayan         ###   ########.fr       */
+/*   Created: 2026/10/13 21:59:52 by jbalayan          #+#    #+#             */
+/*   Updated: 2026/10/14 11:00:09 by jbalayan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "get_next_line.h"
+#include "ft_printf.h"
 
-size_t	ft_strlen(char *str)
+int  ft_putuhex(unsigned int nbr)
 {
-	int	i;
+ 	int	count;
+	char	*upper_hex;
 
-	i = 0;
-	while (str[i])
-	{
-		i++;
-	}
-	return (i);
+	upper_hex = "0123456789ABCDEF";
+	count = 0;
+	if (nbr >= 16)
+		count += ft_putuhex(nbr / 16);
+	write(1, &upper_hex[nbr % 16], 1);
+	count++;
+	return (count);
 }
-
-int end_of_line(char *str)
+/*
+#include <stdio.h>
+int	main(void)
 {
-    int i;
+	int count;
 
-    if (!str)
-        return (0);
-    i = 0;
-    while (str[i])
-    {
-        if (str[i] == '\n')
-            return (1);
-        i++;
-    }
-    return (0);
+	count = ft_putuhex(255);
+	printf("Count: %d", count);
+	write(1, "\n", 1);
+	return (0);
 }
+*/

@@ -1,0 +1,30 @@
+# **************************************************************************** #
+#                                                                              #
+#                                                         :::      ::::::::    #
+#    README                                             :+:      :+:    :+:    #
+#                                                     +:+ +:+         +:+      #
+#    By: jbalayan <jbalayan@student.42bangkok.co    +#+  +:+       +#+         #
+#                                                 +#+#+#+#+#+   +#+            #
+#    Created: 2026/10/11 16:27:57 by jbalayan          #+#    #+#              #
+#    Updated: 2026/10/19 10:31:23 by jbalayan         ###   ########.fr        #
+#                                                                              #
+# **************************************************************************** #
+
+get_next_line
+
+definition:
+
+i.		Open and read a text file.
+ii.		Return the first line during first function call.
+iii.	Return the second line during the second call.
+iv.		Return NULL of the read reach the last part of the file.
+
+Execution:
+
+Step 1: open()  - Open the file (declared in main.c).
+Step 2: read()  - Use read in the (gext_next_line.c). 
+                - read() returns the number of bytes declared in the paramater.
+Step 3: ft_strjoin - buffer will be passed into the parameter of ft_strjoin(src, dts)
+                   - src string will be concatinated into dst.
+                   - dst is teh new string updated with '\n' before it wiol be returned by get_next_line.
+Step 4: 

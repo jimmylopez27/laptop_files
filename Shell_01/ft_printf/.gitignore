@@ -1,0 +1,26 @@
+// A. 
+
+// B. This is main for test.
+
+#include "ft_printf.h"
+
+int	main(void)
+{
+	char	c;
+	char	*str;
+	void	*ptr;
+
+	c = 'A';
+	str = "Hello";
+	ptr = &c;
+	ft_printf("1: Character: %c\n", c);
+	ft_printf("2: String: %s\n", str);
+	ft_printf("3: Pointer: %p\n", ptr);
+	ft_printf("4: Decimal: %d\n", -12345);
+	ft_printf("5: Integer: %i\n", 12345);
+	ft_printf("6: Unsigned: %u\n", 4294967295U);
+	ft_printf("7: Hex Lower: %x\n", 255);
+	ft_printf("8: Hex Upper: %X\n", 255);
+	ft_printf("9: Percent: %%\n");
+	return (0);
+}
