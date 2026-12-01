@@ -39,14 +39,12 @@ int	main(void)
 		return (1);
 	printf("Content: %s\n", (char *)node->content);
 	printf("node address: %p\n", (void *)node);
-
 	str1 = "Hello World";
 	node1 = ft_lstnew(str1);
 	if (!node1)
 			return (1);
 	printf("Content: %s\n", (char *)node1->content);
 	printf("node1 address: %p\n", (void *)node1);
-
 	free(node);
 	free(node1);
 	return (0);

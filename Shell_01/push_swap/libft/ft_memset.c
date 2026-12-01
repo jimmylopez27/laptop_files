@@ -34,13 +34,15 @@ void	*ft_memset(void *b, int c, size_t len)
 
 int	main(void)
 {
-	// String Test
 	char	str[] = "Hello";
+	int		num;
+
+	// String Test
 	ft_memset(str, 'a', sizeof(str));
 	str[5] = '\0';
 	printf("Str: %s\n", str);
 	// Int Test
-	int	num = 42;
+	num = 42;
 	ft_memset(&num, 0, sizeof(num));
 	printf("Num: %d\n", num);
 	return (0);

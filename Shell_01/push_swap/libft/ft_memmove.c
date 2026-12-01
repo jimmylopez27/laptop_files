@@ -12,10 +12,10 @@
 
 #include "libft.h"
 
-//Copies len bytes from src to dst.
-//Safe even if src and dst are located in the overlapping of memory regions.
+// Copies len bytes from src to dst.
+// Safe even if src and dst are located in the overlapping of memory regions.
 // Handles both forward and backward copying.
-//Returns the orginal address of dst.
+// Returns the orginal address of dst.
 void	*ft_memmove(void *dst, const void *src, size_t len)
 {
 	unsigned char		*ptr_dst;
@@ -48,19 +48,18 @@ void	*ft_memmove(void *dst, const void *src, size_t len)
 
 int	main(void)
 {
-	//Case 1: diff. memory block;
 	char	Str0[] = "Hello";
 	char	Dest0[20];
+	char	Str1[] = "Hello";
+	char	Str2[] = "Hello";
 
+	//Case 1: diff. memory block;
 	ft_memmove(Dest0, Str0, sizeof(Str0));
 	printf("Dest0: %s\n", Dest0);
 	//Case 2: same memory block (backward-copy);
-	char	Str1[] = "Hello";
 	ft_memmove(Str1 + 2, Str1, 3);
 	printf("Str1: %s\n", Str1);
-
 	//Case 2.2: same memory block (forward-copy)
-	char Str2[] = "Hello";
 	ft_memmove(Str2, Str2 + 2, 3);
 	printf("Str2: %s\n", Str2);
 	return (0);

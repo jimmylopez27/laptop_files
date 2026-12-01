@@ -35,9 +35,10 @@ int	ft_putnbr(int nbr)
 }
 /*
 #include <stdio.h>
+
 int	main(void)
 {
-	int count;
+	int	count;
 
 	count = ft_putnbr(1235765468);
 	printf("Count: %d", count);

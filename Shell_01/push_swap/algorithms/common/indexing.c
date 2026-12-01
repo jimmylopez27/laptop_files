@@ -10,8 +10,8 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../algorithms.h"
 #include "../../libft/libft.h"
+#include "../algorithms.h"
 
 static void	sift_down(int *values, int size, int root)
 {

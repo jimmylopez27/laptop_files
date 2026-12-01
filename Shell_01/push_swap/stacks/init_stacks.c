@@ -10,8 +10,8 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "stacks.h"
 #include "../libft/libft.h"
+#include "stacks.h"
 
 int	init_stacks(t_stacks *stacks, t_parse *input)
 {

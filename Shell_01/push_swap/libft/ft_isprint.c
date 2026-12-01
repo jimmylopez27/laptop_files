@@ -22,8 +22,8 @@ int	ft_isprint(int c)
 int	main(void)
 {
 	char	str[] = "hellTG789e231";
-	int	i;
-	int	c;
+	int		i;
+	int		c;
 
 	i = 0;
 	while (str[i])

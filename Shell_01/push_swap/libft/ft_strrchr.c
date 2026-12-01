@@ -43,11 +43,8 @@ int	main(void)
 		i++;
 	}
 	printf("str[%c] = %p\n", str[i], (void *)&str[i]);
-
 	p = ft_strrchr(str, 'o');
-
 	printf("return (address = %p\n)", (void *)p);
-
 	return (0);
 }
 */

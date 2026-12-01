@@ -103,7 +103,7 @@ char	**ft_split(char const *s, char c)
 #include <stdio.h>
 #include <stdlib.h>
 
-char	**ft_split(char const *s, char c);
+char			**ft_split(char const *s, char c);
 
 int	main(void)
 {

@@ -12,8 +12,8 @@
 
 #include "libft.h"
 
-//Copy all the bytes of src to dst.
-//Return the orginal address of dst with overwritten copied of src.
+// Copy all the bytes of src to dst.
+// Return the orginal address of dst with overwritten copied of src.
 void	*ft_memcpy(void *dst, const void *src, size_t n)
 {
 	unsigned char		*ptr_dst;
@@ -33,21 +33,21 @@ void	*ft_memcpy(void *dst, const void *src, size_t n)
 /*
 #include <stdio.h>
 
-int main()
+int	main(void)
 {
-    //String Test
-    char str[] = "Hello World";
-    char dst1[20];
+	char	str[] = "Hello World";
+	char	dst1[20];
+	int		num;
+	int		dst2;
 
-    ft_memcpy(dst1, str, sizeof(str));
-    printf("String test: %s\n", dst1);
-
-    // Int Test
-    int num = 42;
-    int dst2 = 0;
-
-    ft_memcpy(&dst2, &num, sizeof(num));
-    printf("Integer test: %d\n", dst2);
-    return (0);
+	//String Test
+	ft_memcpy(dst1, str, sizeof(str));
+	printf("String test: %s\n", dst1);
+	// Int Test
+	num = 42;
+	dst2 = 0;
+	ft_memcpy(&dst2, &num, sizeof(num));
+	printf("Integer test: %d\n", dst2);
+	return (0);
 }
 */

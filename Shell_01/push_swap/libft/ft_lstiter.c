@@ -24,6 +24,7 @@ void	ft_lstiter(t_list *lst, void (*f)(void *))
 }
 /*
 #include <stdio.h>
+
 void	to_upperCase(void *content)
 {
 	char	*str;

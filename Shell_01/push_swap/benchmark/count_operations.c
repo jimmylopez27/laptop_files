@@ -10,8 +10,8 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "benchmark.h"
 #include "../push_swap.h"
+#include "benchmark.h"
 
 static int	apply_swap(t_stacks *s, t_operation op)
 {

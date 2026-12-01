@@ -29,6 +29,7 @@ t_list	*ft_lstlast(t_list *lst)
 }
 /*
 #include <stdio.h>
+
 int	main(void)
 {
 	int		num1;
@@ -37,8 +38,9 @@ int	main(void)
 	t_list	node1;
 	t_list	node2;
 	t_list	node3;
-	t_list	*last_node = NULL;
+	t_list	*last_node;
 
+	last_node = NULL;
 	num1 = 1;
 	num2 = 2;
 	num3 = 3;
@@ -56,8 +58,8 @@ int	main(void)
 	printf("Address of node3: %p\n", &node3);
 	last_node = ft_lstlast(&node1);
 	printf("Last Node Content: %d\n", *(int *)last_node->content);
-        printf("Address of last_node:  %p\n", (void *)last_node);
-        printf("Address of node3:      %p\n", &node3);	
+		printf("Address of last_node:  %p\n", (void *)last_node);
+		printf("Address of node3:      %p\n", &node3);
 	return (0);
 }
 */

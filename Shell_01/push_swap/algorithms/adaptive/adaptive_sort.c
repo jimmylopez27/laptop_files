@@ -10,9 +10,9 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../algorithms.h"
 #include "../../benchmark/benchmark.h"
 #include "../../libft/libft.h"
+#include "../algorithms.h"
 
 t_strategy	select_strategy(double ratio)
 {

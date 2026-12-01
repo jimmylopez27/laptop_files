@@ -12,9 +12,9 @@
 
 #include "ft_printf.h"
 
-int  ft_putuhex(unsigned int nbr)
+int	ft_putuhex(unsigned int nbr)
 {
- 	int	count;
+	int		count;
 	char	*upper_hex;
 
 	upper_hex = "0123456789ABCDEF";
@@ -27,9 +27,10 @@ int  ft_putuhex(unsigned int nbr)
 }
 /*
 #include <stdio.h>
+
 int	main(void)
 {
-	int count;
+	int	count;
 
 	count = ft_putuhex(255);
 	printf("Count: %d", count);

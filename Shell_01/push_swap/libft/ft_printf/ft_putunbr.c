@@ -15,8 +15,8 @@
 int	ft_putunbr(unsigned int nbr)
 {
 	unsigned long	n;
-	static int	count;
-	char	c;
+	static int		count;
+	char			c;
 
 	n = nbr;
 	count = 0;
@@ -29,9 +29,10 @@ int	ft_putunbr(unsigned int nbr)
 }
 /*
 #include <stdio.h>
+
 int	main(void)
 {
-	int count;
+	int	count;
 
 	count = ft_putunbr(-1);
 	printf("Count: %d", count);

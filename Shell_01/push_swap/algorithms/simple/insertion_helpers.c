@@ -10,8 +10,8 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../algorithms.h"
 #include "../../benchmark/benchmark.h"
+#include "../algorithms.h"
 
 static void	build_targets(t_stacks *s, int *targets)
 {

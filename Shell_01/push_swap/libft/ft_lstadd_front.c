@@ -27,16 +27,12 @@ int	main(void)
 
 	lst = ft_lstnew("Old first node");
 	new = ft_lstnew("New first node");
-
 	printf("Before:\n");
 	printf("First node: %s\n", (char *)lst->content);
-
 	ft_lstadd_front(&lst, new);
-
 	printf("\nAfter:\n");
 	printf("First node: %s\n", (char *)lst->content);
 	printf("Second node: %s\n", (char *)lst->next->content);
-
 	return (0);
 }
 */

@@ -12,7 +12,7 @@
 
 #include "libft.h"
 
-static	unsigned int	counter(char const *s)
+static unsigned int	counter(char const *s)
 {
 	unsigned int	n;
 
@@ -57,9 +57,10 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 
 int	main(void)
 {
-	char *words = "HellO";
-	printf("%s\n", ft_strmapi(words, chypering_function));
+	char	*words;
 
+	words = "HellO";
+	printf("%s\n", ft_strmapi(words, chypering_function));
 	return (0);
 }
 */

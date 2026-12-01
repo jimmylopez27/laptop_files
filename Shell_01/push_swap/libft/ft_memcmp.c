@@ -37,15 +37,14 @@ int	ft_memcmp(const void *s1, const void *s2, size_t n)
 
 int	main(void)
 {
-	//Case 0: String
 	char	str1[] = "Hello";
 	char	str2[] = "Hello";
+	int		arr1[] = {1, 2, 3, 4, 5};
+	int		arr2[] = {1, 2, 3, 4, 7};
 
+	//Case 0: String
 	printf("Result: %d\n", ft_memcmp(str1, str2, 5));
 	//Case 1: Int
-	int	arr1[] = {1, 2, 3, 4, 5};
-	int	arr2[] = {1, 2, 3, 4, 7};
-
 	printf("Result: %d\n", ft_memcmp(arr1, arr2, sizeof(arr1)));
 	return (0);
 }

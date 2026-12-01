@@ -15,9 +15,9 @@
 int	ft_putstr(char *str)
 {
 	int	count;
-	
+
 	if (!str)
-	    return (write(1, "(null)", 6));
+		return (write(1, "(null)", 6));
 	count = 0;
 	while (str[count])
 	{

@@ -10,8 +10,8 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "stacks.h"
 #include "../libft/libft.h"
+#include "stacks.h"
 
 void	free_stacks(t_stacks *stacks)
 {

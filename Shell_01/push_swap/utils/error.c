@@ -10,8 +10,8 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../parsing/parsing.h"
 #include "../libft/libft.h"
+#include "../parsing/parsing.h"
 
 int	ps_error(void)
 {

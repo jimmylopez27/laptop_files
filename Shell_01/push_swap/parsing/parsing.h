@@ -22,7 +22,7 @@ typedef enum e_strategy
 	PS_SIMPLE,
 	PS_MEDIUM,
 	PS_COMPLEX
-}		t_strategy;
+}				t_strategy;
 
 typedef struct s_parse
 {
@@ -32,12 +32,12 @@ typedef struct s_parse
 	int			bench;
 }				t_parse;
 
-int		ps_error(void);
-int		ps_isspace(char c);
-int		parse_integer(const char **str, int *value);
-int		validate_input(const char *arg);
-int		check_duplicates(const int *values, int size);
-int		parse_flags(int argc, char **argv, t_parse *input);
-int		parse_args(int argc, char **argv, t_parse *input);
+int				ps_error(void);
+int				ps_isspace(char c);
+int				parse_integer(const char **str, int *value);
+int				validate_input(const char *arg);
+int				check_duplicates(const int *values, int size);
+int				parse_flags(int argc, char **argv, t_parse *input);
+int				parse_args(int argc, char **argv, t_parse *input);
 
 #endif

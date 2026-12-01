@@ -12,7 +12,7 @@
 
 #include "libft.h"
 
-static	int	count_int(long n)
+static int	count_int(long n)
 {
 	int	counter;
 
@@ -27,7 +27,7 @@ static	int	count_int(long n)
 	return (counter);
 }
 
-static	void	store_digits(long n, char *str, int *pos)
+static void	store_digits(long n, char *str, int *pos)
 {
 	if (n > 9)
 		store_digits(n / 10, str, pos);
@@ -64,7 +64,9 @@ char	*ft_itoa(int n)
 
 int	main(void)
 {
-	int	m = 234;
+	int	m;
+
+	m = 234;
 	printf("%d\n", count_int(m));
 	printf("%s\n", ft_itoa(m));
 	return (0);

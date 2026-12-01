@@ -36,7 +36,7 @@ int	main(void)
 {
 	char	str[] = "Hello World";
 	char	dst[20];
-	int	src_size;
+	int		src_size;
 
 	src_size = ft_strlcpy(dst, str, 5);
 	printf("Src size: %d\n", src_size);

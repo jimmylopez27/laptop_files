@@ -10,8 +10,8 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "benchmark.h"
 #include "../libft/libft.h"
+#include "benchmark.h"
 
 static void	put_count(unsigned long long n)
 {
@@ -73,8 +73,8 @@ static void	print_counts(const t_stacks *s)
 	ft_putchar_fd('\n', 2);
 }
 
-void	print_benchmark(const t_stacks *stacks, double ratio,
-		t_strategy mode, t_strategy chosen)
+void	print_benchmark(const t_stacks *stacks, double ratio, t_strategy mode,
+		t_strategy chosen)
 {
 	print_disorder(ratio);
 	print_strategy(mode, chosen);

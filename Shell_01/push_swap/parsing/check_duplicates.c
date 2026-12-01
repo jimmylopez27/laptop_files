@@ -10,7 +10,6 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-
 #include "parsing.h"
 
 int	check_duplicates(const int *values, int size)

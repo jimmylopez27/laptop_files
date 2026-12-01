@@ -12,7 +12,7 @@
 
 #include "libft.h"
 
-//Converts all the bytes of the given memory block to zero up to n.
+// Converts all the bytes of the given memory block to zero up to n.
 void	ft_bzero(void *s, size_t n)
 {
 	unsigned char	*ptr_s;
@@ -28,15 +28,17 @@ void	ft_bzero(void *s, size_t n)
 }
 /*
 #include <stdio.h>
+
 int	main(void)
 {
-	// String Test
 	char	str[] = "Hello";
+	int		num;
+
+	// String Test
 	ft_bzero(str, sizeof(str));
 	printf("Str: %s\n", str);
-
 	// Int Test
-	int	num = 42;
+	num = 42;
 	ft_bzero(&num, sizeof(num));
 	printf("Num: %d\n", num);
 	return (0);

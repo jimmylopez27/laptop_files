@@ -10,15 +10,17 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../push_swap.h"
 #include "../libft/ft_printf/ft_printf.h"
+#include "../push_swap.h"
 
-static int	push(int *dest_stack, int *size_dest_stack, int *src_stack, int *size_src_stack)
+static int	push(int *dest_stack, int *size_dest_stack, int *src_stack,
+		int *size_src_stack)
 {
 	int	tmp;
 	int	j;
 
-	if (!dest_stack || !src_stack || !size_dest_stack || !size_src_stack || *size_src_stack < 1)
+	if (!dest_stack || !src_stack || !size_dest_stack || !size_src_stack
+		|| *size_src_stack < 1)
 		return (0);
 	tmp = src_stack[0];
 	j = 0;

@@ -36,20 +36,18 @@ void	*ft_memchr(const void *s, int c, size_t n)
 
 int	main(void)
 {
-	// Case 1: String
-	char str[] = "Hello";
-	char *c;
+	char	str[] = "Hello";
+	char	*c;
+	int		num[] = {1, 2, 3, 4, 5};
+	char	*n;
 
+	// Case 1: String
 	c = ft_memchr(str, 'x', 4);
 	if (c)
 		printf("Result: %c\n", *c);
 	else
 		printf("C not found.\n");
-
 	// Case 2: Int
-	int num[] = {1, 2, 3, 4, 5};
-	char *n;
-
 	n = ft_memchr(num, 4, sizeof(num));
 	if (n)
 		printf("Result: %u\n", *n);

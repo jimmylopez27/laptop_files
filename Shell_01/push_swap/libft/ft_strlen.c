@@ -33,7 +33,6 @@ int	main(void)
 
 	len = ft_strlen(str);
 	printf("Len is: %zu", len);
-
 	return (0);
 }
 */

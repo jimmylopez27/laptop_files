@@ -10,8 +10,8 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../algorithms.h"
 #include "../../benchmark/benchmark.h"
+#include "../algorithms.h"
 
 int	chunk_width(int size)
 {

@@ -14,13 +14,12 @@
 void	chypering_function(unsigned int n, char *str)
 {
 	(void)n;
-
 	if (*str >= 'a' && *str <= 'z')
 		*str -= 32;
-	else *str += 32;		
+	else *str += 32;
 }
 */
-void	ft_striteri(char *s, void (*f)(unsigned int, char*))
+void	ft_striteri(char *s, void (*f)(unsigned int, char *))
 {
 	unsigned int	n;
 
@@ -34,7 +33,7 @@ void	ft_striteri(char *s, void (*f)(unsigned int, char*))
 /*
 #include <stdio.h>
 
-int	main()
+int	main(void)
 {
 	char	str[] = "Hello";
 

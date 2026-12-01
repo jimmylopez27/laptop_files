@@ -12,9 +12,9 @@
 
 #include "ft_printf.h"
 
-int  ft_putlhex(unsigned int nbr)
+int	ft_putlhex(unsigned int nbr)
 {
- 	int	count;
+	int		count;
 	char	*lower_hex;
 
 	lower_hex = "0123456789abcdef";
@@ -27,9 +27,10 @@ int  ft_putlhex(unsigned int nbr)
 }
 /*
 #include <stdio.h>
+
 int	main(void)
 {
-	int count;
+	int	count;
 
 	count = ft_putlhex(255);
 	printf("Count: %d", count);

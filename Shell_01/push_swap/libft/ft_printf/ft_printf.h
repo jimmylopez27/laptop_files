@@ -11,19 +11,19 @@
 /* ************************************************************************** */
 
 #ifndef FT_PRINTF_H
-#define FT_PRINTF_H
+# define FT_PRINTF_H
 
-#include <unistd.h>
-#include <stdarg.h>
-#include <stdint.h>
+# include <stdarg.h>
+# include <stdint.h>
+# include <unistd.h>
 
 int	ft_printf(const char *fmt, ...);
-int ft_putchr(char   c);
+int	ft_putchr(char c);
 int	ft_putstr(char *str);
-int  ft_putptr(void *ptr);
+int	ft_putptr(void *ptr);
 int	ft_putnbr(int nbr);
 int	ft_putunbr(unsigned int nbr);
-int ft_putlhex(unsigned int nbr);
-int ft_putuhex(unsigned int nbr);
+int	ft_putlhex(unsigned int nbr);
+int	ft_putuhex(unsigned int nbr);
 
 #endif

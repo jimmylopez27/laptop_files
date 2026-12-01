@@ -10,8 +10,8 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "parsing.h"
 #include "../libft/libft.h"
+#include "parsing.h"
 
 static int	same_flag(const char *arg, const char *flag)
 {

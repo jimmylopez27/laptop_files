@@ -54,7 +54,6 @@ int	main(void)
 	node3.content = &num3;
 	node3.next = NULL;
 	node2->next = &node3;
-
 	printf("BEFORE DELETION:\n");
 	printf("Node 1 address: %p\n", (void *)&node1);
 	printf("Node 1 next: %p\n", (void *)node1.next);
@@ -62,11 +61,9 @@ int	main(void)
 	printf("Node 2 next: %p\n", (void *)node2->next);
 	printf("Node 3 address: %p\n", (void *)&node3);
 	printf("Node 3 next: %p\n", (void *)node3.next);
-
 	node1.next = NULL;
 	ft_lstdelone(node2, free);
 	node2 = NULL;
-
 	printf("\nAFTER DELETION:\n");
 	printf("Node 1 address: %p\n", (void *)&node1);
 	printf("Node 1 next: %p\n", (void *)node1.next);

@@ -29,7 +29,7 @@ typedef enum e_operation
 	OP_RRB,
 	OP_RRR,
 	OP_COUNT
-}		t_operation;
+}						t_operation;
 
 typedef struct s_stacks
 {
@@ -41,8 +41,8 @@ typedef struct s_stacks
 	unsigned long long	ops[OP_COUNT];
 }						t_stacks;
 
-int		init_stacks(t_stacks *stacks, t_parse *input);
-void	free_stacks(t_stacks *stacks);
-int		stack_top(const int *stack, int size, int *value);
+int						init_stacks(t_stacks *stacks, t_parse *input);
+void					free_stacks(t_stacks *stacks);
+int						stack_top(const int *stack, int size, int *value);
 
 #endif

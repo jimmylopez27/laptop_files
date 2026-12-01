@@ -10,8 +10,8 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "parsing.h"
 #include "../libft/libft.h"
+#include "parsing.h"
 
 static int	count_values(int argc, char **argv, int start)
 {

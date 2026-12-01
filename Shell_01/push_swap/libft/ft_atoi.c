@@ -39,16 +39,15 @@ int	ft_atoi(const char *str)
 
 int	main(void)
 {
-	char test1[] = "   -42abc";
-	char test2[] = "--36478bncjd";
-	char test3[] = "+12345xyz";
-	char test4[] = "  +0";
+	char	test1[] = "   -42abc";
+	char	test2[] = "--36478bncjd";
+	char	test3[] = "+12345xyz";
+	char	test4[] = "  +0";
 
 	printf("Test1 (\"%s\") = %d\n", test1, ft_atoi(test1));
 	printf("Test2 (\"%s\") = %d\n", test2, ft_atoi(test2));
 	printf("Test3 (\"%s\") = %d\n", test3, ft_atoi(test3));
 	printf("Test4 (\"%s\") = %d\n", test4, ft_atoi(test4));
-
 	return (0);
 }
 */
