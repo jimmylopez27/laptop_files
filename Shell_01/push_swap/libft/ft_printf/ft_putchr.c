@@ -14,7 +14,7 @@
 
 int	ft_putchr(char c)
 {
-	int count;
+	int	count;
 
 	write(1, &c, 1);
 	return (count = 1);

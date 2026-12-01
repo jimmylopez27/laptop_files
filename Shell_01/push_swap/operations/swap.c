@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   swap.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jbalayan <jbalayanemail@student.42.fr      +#+  +:+       +#+        */
+/*   By: jbalayan <jbalayanemail@student.42.fr>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 21:38:06 by jbalayan          #+#    #+#             */
 /*   Updated: 2026/11/24 23:12:48 by jbalayan         ###   ########.fr       */
@@ -25,30 +25,30 @@ static int	swap(int *stack, int size)
 	return (1);
 }
 
-int	sa(int *stackA, int sizeA)
+int	sa(int *stack_a, int size_a)
 {
-	if (!swap(stackA, sizeA))
+	if (!swap(stack_a, size_a))
 		return (0);
 	ft_printf("sa\n");
 	return (1);
 }
 
-int	sb(int *stackB, int sizeB)
+int	sb(int *stack_b, int size_b)
 {
-	if (!swap(stackB, sizeB))
+	if (!swap(stack_b, size_b))
 		return (0);
 	ft_printf("sb\n");
 	return (1);
 }
 
-int	ss(int *stackA, int sizeA, int *stackB, int sizeB)
+int	ss(int *stack_a, int size_a, int *stack_b, int size_b)
 {
-	int	resultA;
-	int	resultB;
+	int	result_a;
+	int	result_b;
 
-	resultA = swap(stackA, sizeA);
-	resultB = swap(stackB, sizeB);
-	if (!resultA && !resultB)
+	result_a = swap(stack_a, size_a);
+	result_b = swap(stack_b, size_b);
+	if (!result_a && !result_b)
 		return (0);
 	ft_printf("ss\n");
 	return (1);

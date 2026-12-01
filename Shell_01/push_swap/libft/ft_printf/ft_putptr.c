@@ -27,7 +27,7 @@ static int	ft_putaddr(uintptr_t n)
 
 int	ft_putptr(void *ptr)
 {
-	int count;
+	int	count;
 
 	if (!ptr)
 		return (ft_putstr("(nil)"));

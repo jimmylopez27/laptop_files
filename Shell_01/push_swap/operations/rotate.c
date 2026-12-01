@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   rotate.c                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jbalayan <jbalayanemail@student.42.fr      +#+  +:+       +#+        */
+/*   By: jbalayan <jbalayanemail@student.42.fr>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 22:45:27 by jbalayan          #+#    #+#             */
 /*   Updated: 2026/11/24 23:14:23 by jbalayan         ###   ########.fr       */
@@ -31,30 +31,30 @@ static int	rotate(int *stack, int size)
 	return (1);
 }
 
-int	ra(int *stackA, int sizeA)
+int	ra(int *stack_a, int size_a)
 {
-	if (!rotate(stackA, sizeA))
+	if (!rotate(stack_a, size_a))
 		return (0);
 	ft_printf("ra\n");
 	return (1);
 }
 
-int	rb(int *stackB, int sizeB)
+int	rb(int *stack_b, int size_b)
 {
-	if (!rotate(stackB, sizeB))
+	if (!rotate(stack_b, size_b))
 		return (0);
 	ft_printf("rb\n");
 	return (1);
 }
 
-int	rr(int *stackA, int sizeA, int *stackB, int sizeB)
+int	rr(int *stack_a, int size_a, int *stack_b, int size_b)
 {
-	int	resultA;
-	int	resultB;
+	int	result_a;
+	int	result_b;
 
-	resultA = rotate(stackA, sizeA);
-	resultB = rotate(stackB, sizeB);
-	if (!resultA && !resultB)
+	result_a = rotate(stack_a, size_a);
+	result_b = rotate(stack_b, size_b);
+	if (!result_a && !result_b)
 		return (0);
 	ft_printf("rr\n");
 	return (1);

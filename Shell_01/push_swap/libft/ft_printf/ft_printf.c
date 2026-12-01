@@ -35,8 +35,8 @@ static int	ft_handle_format(char spec, va_list *ap)
 
 int	ft_printf(const char *fmt, ...)
 {
-	va_list ap;
-	int count;
+	va_list	ap;
+	int		count;
 
 	count = 0;
 	va_start(ap, fmt);
