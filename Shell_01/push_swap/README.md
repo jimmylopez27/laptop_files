@@ -51,7 +51,7 @@ Use at most one strategy selector, before the integer arguments. The `--bench` f
 ./push_swap -4 5 -3 2 0
 ```
 
-If no strategy is specified, the program selects Adaptive. Without `--bench`, standard output contains only the generated operations, one instruction per line. With no arguments, the program returns without printing anything. An already sorted input needs no operations.
+If no strategy is specified, the program selects Adaptive. Without `--bench`, standard output contains only the generated operations, one instruction per line. With no arguments, the program returns without printing anything. An aly sorted input needs no operations.
 
 ### Input validation
 
@@ -106,7 +106,7 @@ done
 For bash (Linux):
 
 ```bash
-read -ra ARG <<< "$(python3 -c 'import random; print(*random.sample(range(-10000, 10000), 500))')"
+ -ra ARG <<< "$(python3 -c 'import random; print(*random.sample(range(-10000, 10000), 500))')"
 for mode in simple medium complex adaptive; do
     echo "Testing $mode:"
     ./push_swap --bench --$mode "${ARG[@]}" > /dev/null
@@ -160,8 +160,8 @@ This preprocessing takes O(n log n) internal computation and O(n) auxiliary spac
 
 The Simple strategy uses a greedy, cost-based insertion method rather than classical adjacent-swap insertion sort. It is designed to preserve existing order whenever possible and reduce unnecessary rotations.
 
-1. Return immediately if Stack A is already sorted.
-2. Compress the values into ranks and check whether A is already sorted in circular order (at most one descending transition around the stack).
+1. Return immediately if Stack A is aly sorted.
+2. Compress the values into ranks and check whether A is aly sorted in circular order (at most one descending transition around the stack).
 3. If needed, preserve a greedy increasing subsequence in A and push the remaining values into B. This subsequence is not necessarily the longest increasing subsequence.
 4. Build a rank-to-target-position table for A. For each value in B, find the position immediately before its next greater rank in A, wrapping to the minimum when necessary.
 5. Estimate the signed rotation costs for A and B. Choose the candidate with the lowest estimated combined cost, perform shared rotations with `rr` or `rrr` when possible, finish individual rotations, and execute `pa`.
@@ -231,7 +231,7 @@ The adaptive strategy uses O(n) auxiliary space in all three regimes. It inherit
 ```text
 push_swap/
 ├── Makefile
-├── README.md
+├── ME.md
 ├── main.c
 ├── push_swap.h
 ├── algorithms/
@@ -292,7 +292,7 @@ Official checker verification on the evaluation platform remains pending. Operat
 
 ### Subject and reference material
 
-- 42, *Push_swap*, Version 1.2 — mandatory requirements, complexity model, disorder metric, benchmark thresholds, and README requirements.
+- 42, *Push_swap*, Version 1.2 — mandatory requirements, complexity model, disorder metric, benchmark thresholds, and ME requirements.
 - Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest and Clifford Stein, *Introduction to Algorithms*, 4th edition, MIT Press, 2022 — insertion sort, heapsort, radix sort, and asymptotic analysis (recommended reference for the algorithm concepts).
 - C library and system manual pages: `man 3 malloc`, `man 3 free`, `man 2 write` — allocation, cleanup, and output.
 - `man make` — Makefile targets, prerequisites and incremental compilation.
