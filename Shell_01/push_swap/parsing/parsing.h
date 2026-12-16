@@ -30,6 +30,7 @@ typedef struct s_parse
 	int			size;
 	t_strategy	mode;
 	int			bench;
+	int 	count;
 }				t_parse;
 
 int				ps_error(void);

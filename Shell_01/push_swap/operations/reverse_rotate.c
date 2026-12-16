@@ -35,7 +35,7 @@ int	rra(int *stack_a, int size_a)
 {
 	if (!reverse_rotate(stack_a, size_a))
 		return (0);
-	ft_printf("rra\n");
+	//ft_printf("rra\n");
 	return (1);
 }
 
@@ -43,7 +43,7 @@ int	rrb(int *stack_b, int size_b)
 {
 	if (!reverse_rotate(stack_b, size_b))
 		return (0);
-	ft_printf("rrb\n");
+	//ft_printf("rrb\n");
 	return (1);
 }
 
@@ -56,6 +56,6 @@ int	rrr(int *stack_a, int size_a, int *stack_b, int size_b)
 	result_b = reverse_rotate(stack_b, size_b);
 	if (!result_a && !result_b)
 		return (0);
-	ft_printf("rrr\n");
+	//ft_printf("rrr\n");
 	return (1);
 }

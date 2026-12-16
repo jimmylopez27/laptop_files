@@ -29,7 +29,7 @@ static int	read_mode(const char *arg, t_parse *input)
 	else if (same_flag(arg, "--adaptive"))
 		input->mode = PS_ADAPTIVE;
 	else if (same_flag(arg, "--count"))
-		put_count(total_operations(stacks)); 
+		input->count = 1;
 	else
 		return (0);
 	return (1);

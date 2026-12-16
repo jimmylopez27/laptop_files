@@ -29,7 +29,7 @@ int	sa(int *stack_a, int size_a)
 {
 	if (!swap(stack_a, size_a))
 		return (0);
-	ft_printf("sa\n");
+	//ft_printf("sa\n");
 	return (1);
 }
 
@@ -37,7 +37,7 @@ int	sb(int *stack_b, int size_b)
 {
 	if (!swap(stack_b, size_b))
 		return (0);
-	ft_printf("sb\n");
+	//ft_printf("sb\n");
 	return (1);
 }
 
@@ -50,6 +50,6 @@ int	ss(int *stack_a, int size_a, int *stack_b, int size_b)
 	result_b = swap(stack_b, size_b);
 	if (!result_a && !result_b)
 		return (0);
-	ft_printf("ss\n");
+	//ft_printf("ss\n");
 	return (1);
 }
