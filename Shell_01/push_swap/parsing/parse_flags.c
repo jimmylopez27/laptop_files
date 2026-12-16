@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   parse_flags.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jbalayan <jbalayan@student.42.fr>          +#+  +:+       +#+        */
+/*   By: ybondoc <ybondoc@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/01 10:30:00 by jbalayan          #+#    #+#             */
-/*   Updated: 2026/12/01 10:30:00 by jbalayan         ###   ########.fr       */
+/*   Created: 2026/12/01 10:30:00 by ybondoc           #+#    #+#             */
+/*   Updated: 2026/12/16 07:36:50 by jbalayan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,6 +28,8 @@ static int	read_mode(const char *arg, t_parse *input)
 		input->mode = PS_COMPLEX;
 	else if (same_flag(arg, "--adaptive"))
 		input->mode = PS_ADAPTIVE;
+	else if (same_flag(arg, "--count"))
+		put_count(total_operations(stacks)); 
 	else
 		return (0);
 	return (1);

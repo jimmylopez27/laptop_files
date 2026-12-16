@@ -1,7 +1,7 @@
 # **************************************************************************** #
 #                                                                              #
 #                                                         :::      ::::::::    #
-#    ME.md                                          :+:      :+:    :+:    #
+#    README.md                                          :+:      :+:    :+:    #
 #                                                     +:+ +:+         +:+      #
 #    By: jbalayan <jbalayan@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
@@ -65,7 +65,7 @@ int	main(void)
 
 **Algorithm:**
 
-1. The function s the format string one character at a time.
+1. The function reads the format string one character at a time.
 2. When `%` is found, it identifies the format specifier and calls the corresponding helper function.
 3. `va_list` and `va_arg` retrieve the arguments passed to the function.
 4. Numbers are printed using division, modulo, and recursion. Decimal numbers use base 10, while hexadecimal numbers use base 16.

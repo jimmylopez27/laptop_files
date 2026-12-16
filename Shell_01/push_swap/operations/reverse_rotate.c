@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   reverse_rotate.c                                   :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jbalayan <jbalayanemail@student.42.fr>     +#+  +:+       +#+        */
+/*   By: ybondoc <ybondocemail@student.42.fr>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/24 22:45:27 by jbalayan          #+#    #+#             */
-/*   Updated: 2026/11/24 23:10:20 by jbalayan         ###   ########.fr       */
+/*   Created: 2026/11/24 22:45:27 by ybondoc           #+#    #+#             */
+/*   Updated: 2026/12/15 20:20:25 by jbalayan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

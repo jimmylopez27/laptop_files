@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   check_duplicates.c                                 :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jbalayan <jbalayanemail@student.42.fr      +#+  +:+       +#+        */
+/*   By: ybondoc <ybondocemail@student.42.fr        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/01 10:12:48 by jbalayan          #+#    #+#             */
-/*   Updated: 2026/12/01 10:42:01 by jbalayan         ###   ########.fr       */
+/*   Created: 2026/12/01 10:12:48 by ybondoc           #+#    #+#             */
+/*   Updated: 2026/12/15 20:17:56 by jbalayan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

@@ -1,4 +1,4 @@
-*This project has been created as part of the 42 curriculum by jbalayan, mdupont.*
+*This activity has been created as part of the 42 curriculum by jbalayan, ybondoc*
 
 # Push_swap
 
@@ -51,7 +51,7 @@ Use at most one strategy selector, before the integer arguments. The `--bench` f
 ./push_swap -4 5 -3 2 0
 ```
 
-If no strategy is specified, the program selects Adaptive. Without `--bench`, standard output contains only the generated operations, one instruction per line. With no arguments, the program returns without printing anything. An aly sorted input needs no operations.
+If no strategy is specified, the program selects Adaptive. Without `--bench`, standard output contains only the generated operations, one instruction per line. With no arguments, the program returns without printing anything. An already sorted input needs no operations.
 
 ### Input validation
 
@@ -106,7 +106,7 @@ done
 For bash (Linux):
 
 ```bash
- -ra ARG <<< "$(python3 -c 'import random; print(*random.sample(range(-10000, 10000), 500))')"
+read -ra ARG <<< "$(python3 -c 'import random; print(*random.sample(range(-10000, 10000), 500))')"
 for mode in simple medium complex adaptive; do
     echo "Testing $mode:"
     ./push_swap --bench --$mode "${ARG[@]}" > /dev/null
@@ -160,8 +160,8 @@ This preprocessing takes O(n log n) internal computation and O(n) auxiliary spac
 
 The Simple strategy uses a greedy, cost-based insertion method rather than classical adjacent-swap insertion sort. It is designed to preserve existing order whenever possible and reduce unnecessary rotations.
 
-1. Return immediately if Stack A is aly sorted.
-2. Compress the values into ranks and check whether A is aly sorted in circular order (at most one descending transition around the stack).
+1. Return immediately if Stack A is already sorted.
+2. Compress the values into ranks and check whether A is already sorted in circular order (at most one descending transition around the stack).
 3. If needed, preserve a greedy increasing subsequence in A and push the remaining values into B. This subsequence is not necessarily the longest increasing subsequence.
 4. Build a rank-to-target-position table for A. For each value in B, find the position immediately before its next greater rank in A, wrapping to the minimum when necessary.
 5. Estimate the signed rotation costs for A and B. Choose the candidate with the lowest estimated combined cost, perform shared rotations with `rr` or `rrr` when possible, finish individual rotations, and execute `pa`.
@@ -231,7 +231,7 @@ The adaptive strategy uses O(n) auxiliary space in all three regimes. It inherit
 ```text
 push_swap/
 ├── Makefile
-├── ME.md
+├── README.md
 ├── main.c
 ├── push_swap.h
 ├── algorithms/
@@ -292,7 +292,7 @@ Official checker verification on the evaluation platform remains pending. Operat
 
 ### Subject and reference material
 
-- 42, *Push_swap*, Version 1.2 — mandatory requirements, complexity model, disorder metric, benchmark thresholds, and ME requirements.
+- 42, *Push_swap*, Version 1.2 — mandatory requirements, complexity model, disorder metric, benchmark thresholds, and README requirements.
 - Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest and Clifford Stein, *Introduction to Algorithms*, 4th edition, MIT Press, 2022 — insertion sort, heapsort, radix sort, and asymptotic analysis (recommended reference for the algorithm concepts).
 - C library and system manual pages: `man 3 malloc`, `man 3 free`, `man 2 write` — allocation, cleanup, and output.
 - `man make` — Makefile targets, prerequisites and incremental compilation.
@@ -300,19 +300,21 @@ Official checker verification on the evaluation platform remains pending. Operat
 
 ### AI usage
 
-ChatGPT assisted with code development, algorithm design and optimization, debugging, testing, and documentation.
+ChatGPT was used as a development and learning aid for the following tasks and project areas:
 
-The implementation was tested locally and verified using Norminette. Both learners are responsible for understanding and defending the code. Official checker validation and peer review remain pending.
+- **Code development and algorithm design (`algorithms/`):** assistance with adapting sorting methods to the restricted Push_swap operations and discussing their operation complexity.
+- **Algorithm optimization (`algorithms/simple/` and `algorithms/medium/`):** assistance with identifying unnecessary rotations and improving sorting strategies and operation counts.
+- **Debugging and testing:** assistance with troubleshooting the program, developing local test cases and benchmark commands, and interpreting test results for the sorting strategies.
+- **Documentation (`README.md`):** assistance with organizing the compilation and usage instructions, explaining the algorithms, documenting complexity bounds, and preparing the README for evaluation.
+
+The local verification results and their limitations are documented in the Performance and testing section above. Both learners are responsible for understanding, reviewing, and being able to explain and defend the entire submitted implementation.
 
 ## Contributors
 
-This is a two-learner group project. Both learners must contribute meaningfully and be able to explain every part of the code.
+This activity was completed by two learners. The table below summarizes the individual contributions of each learner.
 
 | Intra login | Individual contributions |
 | --- | --- |
-| `jbalayan` | Draft for confirmation: project intChatGPT assisted with code development, algorithm design and optimization, debugging, testing, and documentation.
+| `jbalayan` | Code development, sorting algorithm design and optimization, debugging, testing, and project documentation. |
+| `ybondoc` | Primarily implemented the stack operations and argument parsing components, and assisted with other areas of project development. |
 
-The implementation was tested locally and verified using Norminette. Both learners are responsible for understanding and defending the code. Official checker validation and peer review remain pending.egration, local compilation and functional tests, performance optimization/testing, memory leak checks, Norminette verification and Git synchronization. Update to reflect the actual division of implementation work. |
-| `mdupont` | Placeholder login only. Replace with the actual partner's Intra login and document their real implementation, review and testing contributions before submission. |
-
-Before submitting, confirm both logins in the opening line and contributor table, replace the draft contribution descriptions with the actual work performed by each learner, ensure both learners are listed in the assigned repository, and review the full implementation together.
