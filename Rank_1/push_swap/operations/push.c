@@ -45,7 +45,8 @@ int	pa(int *stack_a, int *size_a, int *stack_b, int *size_b)
 {
 	if (!push(stack_a, size_a, stack_b, size_b))
 		return (0);
-	//ft_printf("pa\n");
+	if (!count)
+		ft_printf("pa\n");
 	return (1);
 }
 
@@ -53,6 +54,7 @@ int	pb(int *stack_a, int *size_a, int *stack_b, int *size_b)
 {
 	if (!push(stack_b, size_b, stack_a, size_a))
 		return (0);
-	//ft_printf("pb\n");
+	if (!count)
+		ft_printf("pb\n");
 	return (1);
 }

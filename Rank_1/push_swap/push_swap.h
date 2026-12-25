@@ -24,3 +24,4 @@ int	rr(int *stackA, int sizeA, int *stackB, int sizeB);
 int	rra(int *stackA, int sizeA);
 int	rrb(int *stackB, int sizeB);
 int	rrr(int *stackA, int sizeA, int *stackB, int sizeB);
+extern int count;

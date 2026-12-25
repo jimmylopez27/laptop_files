@@ -13,6 +13,9 @@
 #include "algorithms/algorithms.h"
 #include "benchmark/benchmark.h"
 #include "libft/libft.h"
+#include "push_swap.h"
+
+int count = 0;
 
 int	main(int argc, char **argv)
 {
@@ -30,7 +33,7 @@ int	main(int argc, char **argv)
 		return (1);
 	}
 	ok = run_sort(&stacks, input.mode, input.bench);
-	if (ok && input.count)
+	if (ok && count)
 	{
 		ft_putnbr_fd(total_operations(&stacks), 1);
 		ft_putchar_fd('\n', 1);

@@ -1,55 +1,64 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   swap.c                                             :+:      :+:    :+:   */
+/*   reverse_rotate.c                                   :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: ybondoc <ybondocemail@student.42.fr>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/24 21:38:06 by ybondoc           #+#    #+#             */
-/*   Updated: 2026/12/15 20:21:05 by jbalayan         ###   ########.fr       */
+/*   Created: 2026/11/24 22:45:27 by ybondoc           #+#    #+#             */
+/*   Updated: 2026/12/15 20:20:25 by jbalayan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../libft/ft_printf/ft_printf.h"
 #include "../push_swap.h"
 
-static int	swap(int *stack, int size)
+static int	reverse_rotate(int *stack, int size)
 {
 	int	tmp;
+	int	j;
 
 	if (!stack || size < 2)
 		return (0);
-	tmp = stack[1];
-	stack[1] = stack[0];
+	tmp = stack[size - 1];
+	j = size - 1;
+	while (j > 0)
+	{
+		stack[j] = stack[j - 1];
+		j--;
+	}
 	stack[0] = tmp;
 	return (1);
 }
 
-int	sa(int *stack_a, int size_a)
+int	rra(int *stack_a, int size_a)
 {
-	if (!swap(stack_a, size_a))
+	if (!reverse_rotate(stack_a, size_a))
 		return (0);
-	//ft_printf("sa\n");
+	if (!count)
+		ft_printf("rra\n");
 	return (1);
 }
 
-int	sb(int *stack_b, int size_b)
+int	rrb(int *stack_b, int size_b)
 {
-	if (!swap(stack_b, size_b))
+	if (!reverse_rotate(stack_b, size_b))
 		return (0);
-	//ft_printf("sb\n");
+	if (!count)
+		ft_printf("rrb\n");
 	return (1);
 }
 
-int	ss(int *stack_a, int size_a, int *stack_b, int size_b)
+int	rrr(int *stack_a, int size_a, int *stack_b, int size_b)
 {
 	int	result_a;
 	int	result_b;
 
-	result_a = swap(stack_a, size_a);
-	result_b = swap(stack_b, size_b);
+	result_a = reverse_rotate(stack_a, size_a);
+	result_b = reverse_rotate(stack_b, size_b);
 	if (!result_a && !result_b)
 		return (0);
-	//ft_printf("ss\n");
+	if (!count)
+		ft_printf("rrr\n");
 	return (1);
 }
